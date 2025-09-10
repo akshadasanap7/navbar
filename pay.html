@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>pay Bottom Nav</title>
+  <style>
+    body{
+      margin:0;
+      }
+
+    .bottom-nav{
+      position:fixed;
+       bottom:0; left:0; right:0;
+      background:#600886; 
+      display:flex; 
+      justify-content:space-around;
+      padding:10px 0;
+       color:white;
+    }
+    .nav-item{flex:1;
+      text-align:center; 
+      color:#ddd;
+    cursor:pointer;
+  }
+    .nav-item.active{
+      color:#fff;
+       font-weight:bold;
+      }
+    .nav-item img{width:24px;
+       height:24px;
+        display:block; 
+        margin:0 auto 4px;
+      }
+  </style>
+</head>
+<body>
+  <div class="navbar">
+        <a href="index.html" class="navitem">whatsapp</a>
+        <a href="insta.html" class="navitem">insta</a>
+        <a href="pay.html" class="navitem">phone pay</a>
+    </div>
+  <div class="bottom-nav">
+    <div class="nav-item active">
+       <img src="home.png" alt="Home Icon">
+      Home
+    </div>
+    <div class="nav-item">
+       <img src="search.png" alt="Search Icon">
+      Search
+    </div>
+  <div class="nav-item">
+    <img src="qr-code.png" alt="community icon">
+    scanner
+  </div>
+    <div class="nav-item">
+     <img src="notification.png" alt="call icon">
+     alerts
+  </div>
+  <div class="nav-item">
+     <img src="order-history.png" alt="Profile Icon">
+     order history
+  </div>
+</body>
+</html>
