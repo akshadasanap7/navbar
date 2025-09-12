@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WhatsApp Bottom Nav</title>
+  <style>
+    body{
+      margin:0;
+      }
+    .bottom-nav{
+      position:fixed;
+       bottom:0; left:0; right:0;
+      background:#2b4b47; 
+      display:flex; 
+      justify-content:space-around;
+      padding:10px 0;
+       color:white;
+    }
+     .navbar {
+            background-color: #333;
+            overflow: hidden;
+        }
+
+        .navbar a {
+            float: left;
+            display: block;
+            color: white;
+            text-align: center;
+            padding: 14px 16px;
+            text-decoration: none;
+        }
+    .nav-item{
+      flex:1;
+      text-align:center; 
+      color:#ddd;
+    cursor:pointer;
+  }
+    .nav-item.active{
+      color:#fff;
+       font-weight:bold;
+      }
+    .nav-item img{width:24px;
+       height:24px;
+        display:block; 
+        margin:0 auto 4px;
+      }
+  </style>
+</head>
+<body>
+<div class="navbar">
+        <a href="index.html" class="navitem">whatsapp</a>
+        <a href="insta.html" class="navitem">insta</a>
+        <a href="pay.html" class="navitem">phone pay</a>
+    </div>
+  <div class="bottom-nav">
+    <div class="nav-item active">
+       <img src="chat.png" alt="Chat Icon">
+      Chats
+    </div>
+    <div class="nav-item">
+       <img src="update.png" alt="Status Icon">
+      Status
+    </div>
+  <div class="nav-item">
+    <img src="community.png" alt="community icon">
+    communities
+  </div>
+    <div class="nav-item">
+     <img src="phone-call.png" alt="call icon">
+     calls
+  </div>
+</body>
+</html>
